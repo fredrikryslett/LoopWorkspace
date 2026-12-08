@@ -1,0 +1,13 @@
+name: Test Mac Runner
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-mac:
+    runs-on: macos-26
+    steps:
+      - name: Check Mac and Xcode
+        run: |
+          sw_vers
+          xcodebuild -version
