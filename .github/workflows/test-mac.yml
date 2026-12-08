@@ -5,7 +5,7 @@ on:
 
 jobs:
   test-mac:
-    runs-on: macos-26
+    runs-on: macos-15-intel
     steps:
       - name: Check Mac and Xcode
         run: |
